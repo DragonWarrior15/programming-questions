@@ -224,3 +224,6 @@ codes for programming challenges and practice problems
 * Prefix(prefix)
   * [Count Plates between Candles](prefix/plates_between_candles.py)
   * [Car Pooling](prefix/car_pooling.py)
+
+## Machine Learning
+Problems are in the [machine_learning](machine_learning) folder.
