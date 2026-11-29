@@ -1,3 +1,7 @@
+"""
+https://www.deep-ml.com/problems/106
+"""
+
 import torch
 
 
