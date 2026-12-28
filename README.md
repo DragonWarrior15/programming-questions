@@ -20,6 +20,8 @@ codes for programming challenges and practice problems
     * [longest palindromic subsequence](dynamic_programming/longest_palindromic_subsequence.cpp)
     * [domino and trimino tiling](dynamic_programming/domino_trimino_tiling.cpp)
     * [Maximum Total Spell Damage](dynamic_programming/maximum_total_spell_damange.py)
+    * [Maximum Product Subarray](dynamic_programming/max_product_subarray.py)
+    * [Maximum Sum Circular Subarray](dynamic_programming/max_sum_circular_subarray.py)
   * Others
     * [non prime sum sequence](dynamic_programming/non_prime_sum_sequence.cpp)
     * [house robber | max sum without both adjacent values](dynamic_programming/house_robber.cpp)
@@ -32,6 +34,8 @@ codes for programming challenges and practice problems
     * [generate all parentheses](dynamic_programming/generate_parentheses.cpp)
     * [maximum area of square](dynamic_programming/max_square_area.cpp)
     * [Minimum cost climbing stairs](dynamic_programming/min_cost_climbing_stairs.py)
+    * [Delete and Earn](dynamic_programming/delete_and_earn.py)
+    * [Longest Repeated Subarray](dynamic_programming/maximum_length_of_repeated_subarray.py)
 
 * [Algorithms](algorithms)
   * [sub rectangle sum | O(1) sub sum, image processing](algorithms/subrectangle_sum.cpp)
@@ -220,3 +224,6 @@ codes for programming challenges and practice problems
 * Prefix(prefix)
   * [Count Plates between Candles](prefix/plates_between_candles.py)
   * [Car Pooling](prefix/car_pooling.py)
+
+## Machine Learning
+Problems are in the [machine_learning](machine_learning) folder.
